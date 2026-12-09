@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../meklit"
+		},
+		{
+			"path": "../CS 3rd year 1st semister course/Build Developer Portfolio Website"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "meklit"
+	}
+}
